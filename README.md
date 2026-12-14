@@ -1,3 +1,7 @@
+## NAME: N V MOHANA KRISHNA
+## REG: 212224100039
+
+
 # EX-NO-6-Pseudo-Random-Number
 
 # AIM: 
